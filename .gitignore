@@ -1,0 +1,14 @@
+.env
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+.mypy_cache/
+assets/
+work/
+data/
+*_raw_assets.json
+.ipynb_checkpoints/

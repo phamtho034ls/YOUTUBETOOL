@@ -1,0 +1,1 @@
+"""Production modular architecture package."""
